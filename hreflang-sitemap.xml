@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://www.rise-digital.fr/</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/home"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/home</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/home"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/"/>
+  </url>
+
+  <!-- The Problem / Un Constat -->
+  <url>
+    <loc>https://www.rise-digital.fr/un-constat</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/un-constat"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/the-problem"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/un-constat"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/the-problem</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/un-constat"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/the-problem"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/un-constat"/>
+  </url>
+
+  <!-- How I Work / Mon Approche -->
+  <url>
+    <loc>https://www.rise-digital.fr/mon-approche</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/mon-approche"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/how-i-work"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/mon-approche"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/how-i-work</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/mon-approche"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/how-i-work"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/mon-approche"/>
+  </url>
+
+  <!-- Insights / Perspectives (index) -->
+  <url>
+    <loc>https://www.rise-digital.fr/perspectives</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/perspectives"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/insights"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/perspectives"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/insights</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/perspectives"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/insights"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/perspectives"/>
+  </url>
+
+  <!-- About / À Propos -->
+  <url>
+    <loc>https://www.rise-digital.fr/a-propos</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/a-propos"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/a-propos"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/a-propos"/>
+  </url>
+
+  <!-- Contact -->
+  <url>
+    <loc>https://www.rise-digital.fr/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/contact"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/contact"/>
+  </url>
+
+  <!-- Digital Perception Audit -->
+  <url>
+    <loc>https://www.rise-digital.fr/audit-de-perception-digitale</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/audit-de-perception-digitale"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/digital-perception-audit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/audit-de-perception-digitale"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/digital-perception-audit</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/audit-de-perception-digitale"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/digital-perception-audit"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/audit-de-perception-digitale"/>
+  </url>
+
+  <!-- Freelancers / Recrutement -->
+  <url>
+    <loc>https://www.rise-digital.fr/recrutement-agence-digitale-finance</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/recrutement-agence-digitale-finance"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/freelancers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/recrutement-agence-digitale-finance"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/freelancers</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/recrutement-agence-digitale-finance"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/freelancers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/recrutement-agence-digitale-finance"/>
+  </url>
+
+  <!-- Legal / Mentions légales -->
+  <url>
+    <loc>https://www.rise-digital.fr/mentions-legales</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/disclaimer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/mentions-legales"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/disclaimer</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/disclaimer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/mentions-legales"/>
+  </url>
+
+  <!-- Privacy Policy / Politiques de confidentialité -->
+  <url>
+    <loc>https://www.rise-digital.fr/politiques-de-confidentialite</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/politiques-de-confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/politiques-de-confidentialite"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/privacy-policy</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/politiques-de-confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/politiques-de-confidentialite"/>
+  </url>
+
+  <!-- Insight: Le signal / The signal -->
+  <url>
+    <loc>https://www.rise-digital.fr/perspectives/le-signal-que-votre-cabinet-envoie-deja</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/perspectives/le-signal-que-votre-cabinet-envoie-deja"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/insights/the-signal-your-firm-is-already-sending"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/perspectives/le-signal-que-votre-cabinet-envoie-deja"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/insights/the-signal-your-firm-is-already-sending</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/perspectives/le-signal-que-votre-cabinet-envoie-deja"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/insights/the-signal-your-firm-is-already-sending"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/perspectives/le-signal-que-votre-cabinet-envoie-deja"/>
+  </url>
+
+  <!-- Insight: Discrétion / Discretion -->
+  <url>
+    <loc>https://www.rise-digital.fr/perspectives/la-discretion-nest-pas-une-strategie-digitale</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/perspectives/la-discretion-nest-pas-une-strategie-digitale"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/insights/discretion-is-not-a-digital-strategy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/perspectives/la-discretion-nest-pas-une-strategie-digitale"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/insights/discretion-is-not-a-digital-strategy</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/perspectives/la-discretion-nest-pas-une-strategie-digitale"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/insights/discretion-is-not-a-digital-strategy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/perspectives/la-discretion-nest-pas-une-strategie-digitale"/>
+  </url>
+
+  <!-- Insight: Gouvernance / Governance -->
+  <url>
+    <loc>https://www.rise-digital.fr/perspectives/presence-digitale-gouvernance-avant-marketing</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/perspectives/presence-digitale-gouvernance-avant-marketing"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/insights/not-a-marketing-problem-a-governance-problem"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/perspectives/presence-digitale-gouvernance-avant-marketing"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/insights/not-a-marketing-problem-a-governance-problem</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/perspectives/presence-digitale-gouvernance-avant-marketing"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/insights/not-a-marketing-problem-a-governance-problem"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/perspectives/presence-digitale-gouvernance-avant-marketing"/>
+  </url>
+
+  <!-- Insight: Nouvelle génération / Next-gen -->
+  <url>
+    <loc>https://www.rise-digital.fr/perspectives/nouvelle-generation-family-office-criteres</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/perspectives/nouvelle-generation-family-office-criteres"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/insights/what-next-gen-evaluate-and-what-advisors-miss"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/perspectives/nouvelle-generation-family-office-criteres"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/insights/what-next-gen-evaluate-and-what-advisors-miss</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/perspectives/nouvelle-generation-family-office-criteres"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/insights/what-next-gen-evaluate-and-what-advisors-miss"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/perspectives/nouvelle-generation-family-office-criteres"/>
+  </url>
+
+  <!-- Insight: 3 questions -->
+  <url>
+    <loc>https://www.rise-digital.fr/perspectives/3-questions-avant-toute-action-digitale</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/perspectives/3-questions-avant-toute-action-digitale"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/insights/three-questions-before-you-do-anything-digital"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/perspectives/3-questions-avant-toute-action-digitale"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/en/insights/three-questions-before-you-do-anything-digital</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/perspectives/3-questions-avant-toute-action-digitale"/>
+    <xhtml:link rel="alternate" hreflang="en"        href="https://www.rise-digital.fr/en/insights/three-questions-before-you-do-anything-digital"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/perspectives/3-questions-avant-toute-action-digitale"/>
+  </url>
+
+  <!-- FR-only pages -->
+  <url>
+    <loc>https://www.rise-digital.fr/pour-les-cgp</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/pour-les-cgp"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/pour-les-cgp"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/le-guide-marketing-du-cgp-digital</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/le-guide-marketing-du-cgp-digital"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/le-guide-marketing-du-cgp-digital"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/copywriting-linkedin-pour-gestion-de-patrimoine</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/copywriting-linkedin-pour-gestion-de-patrimoine"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/copywriting-linkedin-pour-gestion-de-patrimoine"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/marketing-digital-pour-cabinet-cgp</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/marketing-digital-pour-cabinet-cgp"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/marketing-digital-pour-cabinet-cgp"/>
+  </url>
+  <url>
+    <loc>https://www.rise-digital.fr/creation-de-site-internet-pour-cgp</loc>
+    <xhtml:link rel="alternate" hreflang="fr"        href="https://www.rise-digital.fr/creation-de-site-internet-pour-cgp"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rise-digital.fr/creation-de-site-internet-pour-cgp"/>
+  </url>
+
+</urlset>
